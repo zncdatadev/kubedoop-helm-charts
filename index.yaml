@@ -319,9 +319,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-09-14T11:34:12.802634811Z"
+    created: "2026-11-29T15:55:02.995372689Z"
     description: The Kubedoop operator for Hbase
-    digest: 1502acd8a9869998b3ce088ad76d9712a642f6a1968057bf9f4abfdbd6c0a635
+    digest: 53cfbb9a16176ae1695c685b2591d6ac25efd1f385972589c45cad3ae971877b
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-11-29T15:54:20.511371713Z"
+generated: "2026-11-29T15:55:02.994619789Z"
