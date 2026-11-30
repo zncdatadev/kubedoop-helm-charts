@@ -68,9 +68,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-11-30T12:32:13.515590839Z"
+    created: "2026-11-30T13:11:44.07196024Z"
     description: The Kubedoop operator for Apache airflow
-    digest: 2de03969cd8480dfd74381bcaf9db50f4493c09eeb00ebb7c3f3842bd02c2ffe
+    digest: bce9ad6298ba78566c657eefe886ae97a11dca64a5232a8d81f794b1726c145c
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-11-30T12:32:13.514500832Z"
+generated: "2026-11-30T13:11:44.070997097Z"
