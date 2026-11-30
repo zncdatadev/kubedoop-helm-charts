@@ -675,9 +675,9 @@ entries:
     version: 0.4.0-dev
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-11-30T08:02:40.523656952Z"
+    created: "2026-11-30T08:04:23.575630997Z"
     description: The Kubedoop operator for Apache NiFi
-    digest: c4773c73c7137e02a3d19b6bdc17063a1057ce06d60ce3d2c02454d1a8fcc13e
+    digest: c7fad0b75f059d16b4080b0b4a14cb12e87bbbc8966dfa52551a95c9961e193a
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-11-30T08:02:40.522631926Z"
+generated: "2026-11-30T08:04:23.574540051Z"
