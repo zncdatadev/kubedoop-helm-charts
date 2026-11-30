@@ -398,9 +398,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-08-23T11:19:03.308915888Z"
+    created: "2026-11-30T08:41:18.382382472Z"
     description: The Kubedoop operator for Apache HDFS
-    digest: 7789481e8f3eb4dc3c504face27b14906acd1b0b3d1526c02067f1c79258f676
+    digest: 473d59210c613fabfccebec5865794ef63508d8907ad97c8ea6abb8293f05a10
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-11-30T08:40:54.398496528Z"
+generated: "2026-11-30T08:41:18.381333555Z"
