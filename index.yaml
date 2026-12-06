@@ -477,9 +477,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-06T15:41:01.114224223Z"
+    created: "2026-12-06T15:43:10.814678831Z"
     description: The Kubedoop Operator for Apache Hive
-    digest: d8c427eef4efb1f5c67bb8d720f2bf15beb7d045351593400e1ab0c1a3ed7b4f
+    digest: a526b231d66fdff79bc98bcb3ed6dbe020495a4d45d4c8f88db8daf2e3fea623
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-06T15:41:01.113430825Z"
+generated: "2026-12-06T15:43:10.813660528Z"
