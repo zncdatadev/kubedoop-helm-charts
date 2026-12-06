@@ -635,9 +635,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-04T12:36:44.76257563Z"
+    created: "2026-12-06T12:02:43.244934514Z"
     description: The Kubedoop Listener Operator
-    digest: d4d4534f2dd95f382c45ba5b6d29d7a6cf45e97154ed8d07b3229e54fec7b587
+    digest: 810dad66b755b47d8bf260d26e7b06006ca11215b49a828c53d0a3977865938b
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-04T12:37:50.430777613Z"
+generated: "2026-12-06T12:02:43.244090334Z"
