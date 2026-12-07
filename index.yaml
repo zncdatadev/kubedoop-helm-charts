@@ -556,9 +556,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-06T16:34:28.743594929Z"
+    created: "2026-12-07T00:38:00.773293437Z"
     description: The Kubedoop operator for Apache Kafka
-    digest: 11716a8b8185cde7b4d038a5d372eb3f28dc9a68a0fb6a6e8de48d753835b2bf
+    digest: 5f49f4b01418abb282569ec53d01f552e018b6f5fb07b35896a26813d337232d
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-07T00:32:44.634924603Z"
+generated: "2026-12-07T00:38:00.772537026Z"
