@@ -833,9 +833,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-11T15:12:43.151610229Z"
+    created: "2026-12-11T15:43:19.141171126Z"
     description: The Kubedoop operator for Apache Spark k8s
-    digest: df9246b3e66848ad96c5b61e68f38abe961dd6276c68f71e965c875ebcbdee3c
+    digest: 32c38a36745b674013b7fbe06db9c83a96ce0f773a57b1ba6844da0e4fe20b6a
     kubeVersion: '>=1.29.0-0'
     maintainers:
     - email: zncdatadev@googlegroups.com
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-11T15:12:43.15087868Z"
+generated: "2026-12-11T15:43:19.140351224Z"
