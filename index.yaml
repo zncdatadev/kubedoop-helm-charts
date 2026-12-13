@@ -979,9 +979,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-13T11:14:57.849276432Z"
+    created: "2026-12-13T15:33:40.166461697Z"
     description: The Kubedoop operator for Trino
-    digest: e4fde60a989a3264c299984f3e5b1bdd94c0b2be123a897dface4f8cd1a687de
+    digest: 8b0df9208bb911ae6725ac13a0ec63698c2b155689d46db3755a2785a2158d2b
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-13T15:33:36.826330461Z"
+generated: "2026-12-13T15:33:40.165828572Z"
