@@ -913,9 +913,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-28T03:08:34.528787801Z"
+    created: "2026-12-29T01:57:58.997883736Z"
     description: The Kubedoop operator for Apache Superset
-    digest: 25c6728dd55933ec5a22a21e6751703e31697d448be48fcb5a880c3998ea8020
+    digest: 8baa47672ab9f9ba64bc7a5817bb9c87c162153c4eea4978b10fcf9b0c291652
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-29T01:57:35.650706442Z"
+generated: "2026-12-29T01:57:58.997156597Z"
