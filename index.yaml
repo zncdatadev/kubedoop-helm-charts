@@ -213,9 +213,9 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.0-dev
-    created: "2026-12-28T03:05:15.574028356Z"
+    created: "2026-12-29T01:58:19.030593923Z"
     description: The Kubedoop operator for Apache DolphinScheduler
-    digest: e8a48dfb9fa69a3806f4be686cc4ae27574707bb2c866962486b9fad82b89c1a
+    digest: ebadd3dd12b816be1d87016ab93611875c014360835ef45586b837eb270407c5
     maintainers:
     - email: zncdatadev@googlegroups.com
       name: ZNCDataDev Team
@@ -1069,4 +1069,4 @@ entries:
     urls:
     - oci://quay.io/kubedoopcharts/zookeeper-operator:0.0.0-dev
     version: 0.0.0-dev
-generated: "2026-12-29T01:57:58.997156597Z"
+generated: "2026-12-29T01:58:19.029270146Z"
